@@ -38,3 +38,5 @@ Run the tests:
 ```sh
 npm test
 ```
+
+You are now ready to use and develop the Vape Pen Manufacturing Machine Calibration system. Check out the Calibration Procedures page for detailed instructions on how to calibrate the machines.
