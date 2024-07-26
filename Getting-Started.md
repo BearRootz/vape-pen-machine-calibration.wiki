@@ -1,5 +1,3 @@
-# Getting Started
-
 Follow these steps to get started with the Vape Pen Manufacturing Machine Calibration project.
 
 ## Prerequisites
@@ -33,3 +31,10 @@ Start the calibration system:
 
 ```sh
 npm start
+```
+
+Run the tests:
+
+```sh
+npm test
+```
