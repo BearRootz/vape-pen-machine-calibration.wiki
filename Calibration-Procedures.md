@@ -1,6 +1,3 @@
-```markdown
-# Calibration Procedures
-
 This page provides detailed information on the calibration procedures for the Vape Pen Manufacturing Machine Calibration system.
 
 ## Sensor Integration
